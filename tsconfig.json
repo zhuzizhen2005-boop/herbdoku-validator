@@ -6,7 +6,6 @@
     "target": "ESNext",
     "verbatimModuleSyntax": true,
     "allowJs": true,
-    "resolveJsonModule": true,
     "moduleDetection": "force",
 
     /* Strictness */
@@ -20,8 +19,8 @@
     // "sourceMap": true,
 
     /* If NOT transpiling with TypeScript: */
-    "moduleResolution": "Node",
-    "module": "ESNext",
+    // Use bundler defaults for resolution and JSON imports, letting ts-jest change the module format.
+    "module": "Preserve",
     "noEmit": true,
 
     /* If your code runs in the DOM: */
